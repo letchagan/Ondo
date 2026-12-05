@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ondo — a free, Rust-native music player, coming soon</title>
+<title>Ondo — a free, fast desktop music player for Windows &amp; Linux</title>
+<meta name="description" content="Ondo is a free desktop music player written in Rust. Search and stream music, import playlists from Spotify, YouTube and Apple Music, and read synced lyrics in your own script or Tanglish.">
+<meta property="og:title" content="Ondo — a free, fast desktop music player">
+<meta property="og:description" content="Search and stream music, import your playlists, and sing along with synced lyrics in your own script or Tanglish. Free for Windows and Linux.">
+<meta property="og:image" content="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -25,8 +29,14 @@
       </svg>
       ondo
     </a>
+    <nav class="header-nav" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#import">Import</a>
+      <a href="#lyrics">Lyrics</a>
+      <a href="#download">Download</a>
+    </nav>
     <div class="header-right">
-      <div class="status"><span class="dot"></span>Launching soon</div>
+      <a class="status live" href="https://github.com/letchagan/Ondo-Launch-page/releases"><span class="dot"></span>v0.1.0 is out</a>
       <button id="themeBtn" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
         <svg id="themeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="5"></circle>
@@ -39,39 +49,41 @@
   <main>
     <section class="hero">
       <div>
-        <div class="eyebrow reveal-hero">v1.0 · Rust-Native Audio Engine</div>
+        <div class="eyebrow reveal-hero">v0.1.0 · Now available for Windows &amp; Linux</div>
         <h1 class="reveal-hero delay-1">Music that moves like a wave.</h1>
-        <p class="lede reveal-hero delay-2">Ondo is a free music player built from the ground up in Rust, so it starts fast, stays light and never gets in the way of your playlist. Join the waitlist and we’ll email you the day it’s ready.</p>
-        <form id="f" class="reveal-hero delay-3" novalidate>
-          <div class="input-wrap">
-            <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" aria-label="Email address" required>
-          </div>
-          <button id="btn" type="submit">
-            <span>Join the waitlist</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </button>
-        </form>
-        <p id="msg" class="msg reveal-hero delay-3" role="status" aria-live="polite">Free to use. One email at launch, nothing else.</p>
+        <p class="lede reveal-hero delay-2">Ondo is a free desktop music player built in Rust. Search and stream any song, bring your playlists over from other apps, and sing along with synced lyrics, in your own script or in Tanglish.</p>
 
-        <div class="hero-specs reveal-hero delay-4" aria-label="Performance targets">
+        <div class="dl-row reveal-hero delay-3" data-download>
+          <a class="btn btn-primary" data-os="windows" href="https://github.com/letchagan/Ondo-Launch-page/releases">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+            <span>Download for Windows</span>
+          </a>
+          <a class="btn btn-secondary" data-os="linux" href="https://github.com/letchagan/Ondo-Launch-page/releases">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            <span>Download for Linux</span>
+          </a>
+        </div>
+        <p class="msg reveal-hero delay-3">Free · No account needed · Windows 10/11 and 64-bit Linux</p>
+
+        <div class="hero-specs reveal-hero delay-4" aria-label="Highlights">
           <div class="spec-item">
-            <span class="spec-val">&lt; 80 ms</span>
-            <span class="spec-lbl">Cold Start</span>
+            <span class="spec-val">Free</span>
+            <span class="spec-lbl">No ads, no account</span>
           </div>
           <div class="spec-item">
-            <span class="spec-val">~14 MB</span>
-            <span class="spec-lbl">Idle RAM</span>
+            <span class="spec-val">6+ apps</span>
+            <span class="spec-lbl">Playlist import</span>
           </div>
           <div class="spec-item">
-            <span class="spec-val">YouTube</span>
-            <span class="spec-lbl">Search &amp; Stream</span>
+            <span class="spec-val">Synced</span>
+            <span class="spec-lbl">Lyrics + Tanglish</span>
           </div>
         </div>
       </div>
 
       <div class="mark-stage reveal-hero delay-2">
-        <div id="heroMark" class="mark" role="button" tabindex="0" aria-label="Interactive Ondo wave mark — click to toggle wave tempo">
-          <svg viewBox="0 0 100 100">
+        <div id="heroMark" class="mark ascii-active" role="button" tabindex="0" aria-label="Interactive Ondo wave mark — click to toggle wave tempo">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
             <defs>
               <clipPath id="in"><circle cx="50" cy="50" r="40"/></clipPath>
               <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -80,56 +92,66 @@
                 <stop offset="100%" stop-color="#FF5B3A"/>
               </linearGradient>
             </defs>
-            <!-- Subtle vinyl/speaker tick ring -->
             <circle class="mark-ring-outer" cx="50" cy="50" r="47.5" fill="none" stroke="var(--line-strong)" stroke-width="1" stroke-dasharray="2 5" opacity=".75"/>
-            <!-- Main O ring -->
             <circle cx="50" cy="50" r="42" fill="none" stroke="var(--ring)" stroke-width="8.5"/>
-            <!-- Clipped travelling waves -->
             <g clip-path="url(#in)">
-              <!-- Secondary harmonic ghost wave -->
               <g class="travel-slow" opacity=".32">
                 <path d="M-120 50 C -108 32,-96 32,-86 50 S -64 68,-52 50 S -30 32,-18 50 S 4 68,16 50 C 28 32,40 32,50 50 S 72 68,84 50 S 106 32,118 50 S 140 68,152 50" fill="none" stroke="#FF5B3A" stroke-width="5" stroke-linecap="round"/>
               </g>
-              <!-- Primary wave -->
               <g class="travel">
                 <path d="M-120 50 C -108 24,-96 24,-86 50 S -64 76,-52 50 S -30 24,-18 50 S 4 76,16 50 C 28 24,40 24,50 50 S 72 76,84 50 S 106 24,118 50 S 140 76,152 50" fill="none" stroke="url(#waveGrad)" stroke-width="9" stroke-linecap="round"/>
               </g>
             </g>
           </svg>
+          <div class="ascii-frame" aria-hidden="true">
+            <div class="ascii-chrome">
+              <span class="ascii-tag">ONDO.WAVE // LIVE</span>
+              <span class="ascii-ramp" id="asciiRampLabel">.:-=+*#%@</span>
+            </div>
+            <pre id="asciiMark" class="ascii-canvas"></pre>
+          </div>
         </div>
-        <div class="mark-hint" id="markHint">Click wave to toggle tempo · 1.0×</div>
+        <div class="mark-controls">
+          <div class="mark-modes" role="tablist" aria-label="Wave visualizer style">
+            <button class="mode-btn active" type="button" role="tab" aria-selected="true" data-mark-mode="ascii">ASCII</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mark-mode="braille">Braille</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mark-mode="blocks">Blocks</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mark-mode="svg">Vector</button>
+          </div>
+          <div class="mark-hint" id="markHint">Click wave · 1.0×</div>
+        </div>
       </div>
     </section>
 
-    <!-- Interactive First Look UI Preview -->
-    <section class="preview-section reveal" aria-label="Ondo Player Preview">
+    <!-- Interactive player preview -->
+    <section class="preview-section reveal" aria-label="Ondo player preview">
       <div class="section-head">
         <div>
-          <p class="section-kicker">First Look</p>
+          <p class="section-kicker">Take a look</p>
           <h2 class="section-title">Designed to stay out of your way.</h2>
         </div>
-        <p class="section-sub">Clean queue controls, real-time waveform scrubbing, and zero visual clutter. Press play to preview the motion.</p>
+        <p class="section-sub">Search, queue, shuffle and repeat, without the clutter. Press play to preview the motion.</p>
       </div>
 
       <div id="playerCard" class="player-card">
         <div class="player-main">
           <div class="player-top">
             <div class="track-info">
-              <div class="album-art" aria-hidden="true">
-                <svg viewBox="0 0 100 100">
-                  <circle cx="50" cy="50" r="36" fill="none" stroke="rgba(255,255,255,.85)" stroke-width="8"/>
-                  <path d="M22 50 C 32 30, 42 30, 50 50 S 68 70, 78 50" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
-                </svg>
+              <div class="album-art ascii-art" aria-hidden="true">
+                <pre id="asciiAlbum" class="ascii-album"></pre>
               </div>
               <div class="track-meta">
                 <div class="track-title" id="trackTitle">Midnight Harmonics</div>
-                <div class="track-artist" id="trackArtist">Ondo Sessions · YouTube Stream</div>
+                <div class="track-artist" id="trackArtist">Ondo Sessions</div>
               </div>
             </div>
-            <span class="codec-badge" id="codecBadge">OPUS · 251 · Stream</span>
+            <div class="player-badges">
+              <button class="viz-toggle active" id="vizToggle" type="button" aria-pressed="true" title="Toggle ASCII waveform mode">ASCII EQ</button>
+              <span class="codec-badge" id="codecBadge">Synced lyrics</span>
+            </div>
           </div>
 
-          <div class="wave-bars" id="waveBars" role="slider" aria-label="Playback progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="36" tabindex="0"></div>
+          <div class="wave-bars ascii-eq" id="waveBars" role="slider" aria-label="Playback progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="36" tabindex="0"></div>
 
           <div class="player-controls">
             <div class="ctrl-left">
@@ -148,7 +170,7 @@
         </div>
 
         <div class="player-queue">
-          <div class="queue-label"><span>Up Next</span><span>Gapless</span></div>
+          <div class="queue-label"><span>Up next</span><span>Autoplay on</span></div>
           <div class="queue-row active" data-idx="0">
             <div class="q-left"><span class="q-num">01</span><span class="q-name">Midnight Harmonics</span></div>
             <span class="q-dur">03:52</span>
@@ -169,11 +191,11 @@
       </div>
     </section>
 
-    <!-- Feature Grid -->
-    <section class="facts reveal" aria-label="About Ondo">
+    <!-- Features -->
+    <section id="features" class="facts reveal" aria-label="Features">
       <div class="section-head">
         <div>
-          <p class="section-kicker">Architecture &amp; Craft</p>
+          <p class="section-kicker">What's inside</p>
           <h2 class="section-title">Everything you need, nothing you don’t.</h2>
         </div>
       </div>
@@ -181,88 +203,178 @@
       <div class="facts-grid">
         <article class="fact-card">
           <div class="fact-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           </div>
-          <h3>Written in Rust</h3>
-          <p>Built natively for quick startup, smooth scrolling and low memory use.</p>
-        </article>
-
-        <article class="fact-card">
-          <div class="fact-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3>Free to use</h3>
-          <p>No subscription and no paywalled features. Open it and play.</p>
-        </article>
-
-        <article class="fact-card">
-          <div class="fact-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-          </div>
-          <h3>Plays from YouTube</h3>
-          <p>Search and play the music you already know, in a player designed around it.</p>
+          <h3>Search &amp; stream</h3>
+          <p>Find any song, artist or album and play it right away, with high-resolution album art.</p>
         </article>
 
         <article class="fact-card">
           <div class="fact-icon" aria-hidden="true">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
           </div>
-          <h3>Playlist &amp; Queue Flow</h3>
-          <p>Build queues, reorder tracks on the fly, and keep your music moving without interruptions.</p>
+          <h3>Playlists &amp; liked songs</h3>
+          <p>Create your own playlists, like songs, and play or shuffle any of them with one click.</p>
         </article>
 
         <article class="fact-card">
           <div class="fact-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
           </div>
-          <h3>Instant Search</h3>
-          <p>Find tracks, artists, and mixes in milliseconds with keyboard-first navigation.</p>
+          <h3>Import from other apps</h3>
+          <p>Bring your playlists over from Spotify, YouTube, Apple Music, JioSaavn, Deezer and more.</p>
         </article>
 
         <article class="fact-card">
           <div class="fact-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h13"/></svg>
           </div>
-          <h3>Light &amp; Focused</h3>
-          <p>No browser tabs, no heavy runtime, and no clutter — just a fast desktop player built for listening.</p>
+          <h3>Lyrics in your script</h3>
+          <p>Synced lyrics that follow the song. Switch between the original script and Tanglish, Hinglish and more.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4c2 0 3 1 4 2.6l2 4.8c1 1.6 2 2.6 4 2.6h4M3 17h4c2 0 3-1 3.6-2.2M13.6 9.2C14.3 8 15.5 7 17.5 7H21M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>
+          </div>
+          <h3>Shuffle, repeat &amp; autoplay</h3>
+          <p>Repeat one or all, shuffle anything, and let autoplay keep the music going with similar songs.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
+          </div>
+          <h3>Your keyboard, your keys</h3>
+          <p>Shortcuts for everything, and you can change any of them. Media keys and headphone buttons work too.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Written in Rust</h3>
+          <p>A native app, not a website in a window. It opens fast and stays light.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
+          </div>
+          <h3>Plays where you listen</h3>
+          <p>Picks your headphones automatically, or choose any speaker. Dark and light themes included.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Free &amp; private</h3>
+          <p>No subscription, no account and no tracking. Your library stays on your computer.</p>
         </article>
       </div>
     </section>
 
-    <!-- Launch Roadmap -->
-    <section class="roadmap reveal" aria-label="Launch Roadmap">
+    <!-- Playlist import -->
+    <section id="import" class="import reveal" aria-label="Import playlists">
       <div class="section-head">
         <div>
-          <p class="section-kicker">Road to v1.0</p>
-          <h2 class="section-title">Where we are right now.</h2>
+          <p class="section-kicker">Bring your music</p>
+          <h2 class="section-title">Your playlists, moved in a minute.</h2>
+        </div>
+        <p class="section-sub">Paste a playlist link, or pick an exported file. Ondo finds every song and saves it as a new playlist.</p>
+      </div>
+
+      <div class="import-grid">
+        <div class="import-card">
+          <h3>Paste a link</h3>
+          <div class="chips">
+            <span class="chip">Spotify</span>
+            <span class="chip">YouTube</span>
+            <span class="chip">YouTube Music</span>
+            <span class="chip">Apple Music</span>
+            <span class="chip">JioSaavn</span>
+            <span class="chip">Deezer</span>
+            <span class="chip">SoundCloud</span>
+          </div>
+          <p>Works with any <strong>public</strong> playlist or album link.</p>
+        </div>
+        <div class="import-card">
+          <h3>Or choose a file</h3>
+          <div class="chips">
+            <span class="chip mono">.csv</span>
+            <span class="chip mono">.m3u</span>
+            <span class="chip mono">.m3u8</span>
+            <span class="chip mono">.txt</span>
+          </div>
+          <p>Exports from Exportify, TuneMyMusic, Soundiiz, iTunes / Apple Music, VLC and most music players.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lyrics demo -->
+    <section id="lyrics" class="lyrics reveal" aria-label="Lyrics in your script">
+      <div class="lyrics-copy">
+        <p class="section-kicker">Sing along</p>
+        <h2 class="section-title">Lyrics the way you read them.</h2>
+        <p class="section-sub">Lyrics scroll in time with the song. If the lyrics are in Tamil, Hindi, Telugu, Malayalam or Kannada, switch to Tanglish, Hinglish, Tenglish, Manglish or Kanglish with one click. Ondo converts them for you when nobody has uploaded an English-letter version.</p>
+      </div>
+
+      <div class="lyrics-card">
+        <div class="seg" role="tablist" aria-label="Lyrics script">
+          <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-script="original">Original script</button>
+          <button class="seg-btn" type="button" role="tab" aria-selected="false" data-script="roman">Tanglish</button>
+        </div>
+        <ol class="lyric-lines" id="lyricLines" aria-live="polite">
+          <li data-original="இசை எங்கும் பரவட்டும்" data-roman="Isai engum paravattum">இசை எங்கும் பரவட்டும்</li>
+          <li class="active" data-original="மனம் மெல்ல ஆடுது" data-roman="Manam mella aadudhu">மனம் மெல்ல ஆடுது</li>
+          <li data-original="ஒவ்வொரு நொடியும் ஒரு பாடல்" data-roman="Ovvoru nodiyum oru paadal">ஒவ்வொரு நொடியும் ஒரு பாடல்</li>
+        </ol>
+        <p class="lyrics-note">Press <kbd>T</kbd> in Ondo to switch.</p>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="roadmap reveal" aria-label="Roadmap">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">The journey</p>
+          <h2 class="section-title">Where Ondo is right now.</h2>
         </div>
       </div>
 
       <div class="roadmap-steps">
         <div class="step-card done">
-          <div class="step-badge">● 01 · Completed</div>
-          <h3>Rust Audio Core</h3>
-          <p>Low-latency native playback pipeline, smooth buffering, and fast stream decoding.</p>
+          <div class="step-badge">● 01 · Done</div>
+          <h3>Rust audio core</h3>
+          <p>Native playback, streaming, media keys and output-device switching.</p>
         </div>
         <div class="step-card current">
-          <div class="step-badge">◉ 02 · In Progress</div>
-          <h3>Interface &amp; Search Polish</h3>
-          <p>Refining waveforms, keyboard navigation, theme support, and instant YouTube search.</p>
+          <div class="step-badge">◉ 02 · Out now</div>
+          <h3>v0.1.0 public release</h3>
+          <p>Playlists, playlist import, synced lyrics with Tanglish, custom shortcuts, shuffle, repeat and autoplay.</p>
         </div>
         <div class="step-card">
-          <div class="step-badge">○ 03 · Next Up</div>
-          <h3>Waitlist Launch</h3>
-          <p>Public release for everyone on the list — one clean email the day builds go live.</p>
+          <div class="step-badge">○ 03 · Next</div>
+          <h3>Shaped by you</h3>
+          <p>Tell us what to build next. Feature ideas and bug reports are welcome on <a href="https://github.com/letchagan/Ondo-Desktop/issues">GitHub</a>.</p>
         </div>
       </div>
     </section>
 
-    <!-- Name Origin -->
+    <!-- Name origin -->
     <section class="name reveal" aria-label="The Ondo name and mark">
       <div>
         <p class="section-kicker">The Name</p>
         <h2>Why “Ondo”?</h2>
         <p>It comes from “onda”, the word for wave. The mark is a sound wave travelling through a circle: the O of the name, a speaker cone and a record all at once.</p>
+        <div class="ascii-specimen" aria-hidden="true">
+          <div class="ascii-specimen-head">
+            <span>MARK.SPECIMEN</span>
+            <span>GLYPH // WAVE</span>
+          </div>
+          <pre id="asciiSpecimen" class="ascii-specimen-art"></pre>
+        </div>
       </div>
 
       <div class="anatomy">
@@ -280,11 +392,33 @@
         </div>
       </div>
     </section>
+
+    <!-- Download -->
+    <section id="download" class="cta reveal" aria-label="Download Ondo">
+      <h2>Ready to listen?</h2>
+      <p>Free for Windows 10/11 and 64-bit Linux. No account needed.</p>
+      <div class="dl-row center" data-download>
+        <a class="btn btn-primary" data-os="windows" href="https://github.com/letchagan/Ondo-Launch-page/releases">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+          <span>Download for Windows</span>
+        </a>
+        <a class="btn btn-secondary" data-os="linux" href="https://github.com/letchagan/Ondo-Launch-page/releases">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+          <span>Download for Linux</span>
+        </a>
+      </div>
+      <p class="cta-note">Windows may show “Windows protected your PC” because Ondo isn’t code-signed yet. Click <strong>More info → Run anyway</strong>.</p>
+    </section>
   </main>
 
   <footer>
-    <span>© Ondo</span>
-    <span>Ondo is not affiliated with, endorsed by or sponsored by YouTube or Google LLC. All trademarks belong to their owners.</span>
+    <span>© 2026 Ondo · Made with <a href="https://slint.dev">Slint</a></span>
+    <div class="footer-links">
+      <a href="https://github.com/letchagan/Ondo-Launch-page/releases">Releases</a>
+      <a href="https://github.com/letchagan/Ondo-Desktop#readme">Guide</a>
+      <a href="https://github.com/letchagan/Ondo-Desktop/issues">Report a bug</a>
+    </div>
+    <span class="footer-disclaimer">Ondo is an independent app, not affiliated with or endorsed by YouTube, Google, Spotify, Apple, JioSaavn, Deezer or SoundCloud. All trademarks belong to their owners.</span>
   </footer>
 </div>
 
