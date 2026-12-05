@@ -8,7 +8,7 @@
 
 Search and stream music, build playlists, bring your playlists over from other apps, and sing along with synced lyrics, in your own script or in Tanglish.
 
-### [⬇ Download the latest version](https://github.com/letchagan/Ondo-Desktop/releases/latest)
+### [⬇ Download the latest version](https://github.com/letchagan/Ondo-Launch-page/releases/tag/0.1.0)
 
 [Features](#features) · [Install](#install) · [Importing playlists](#importing-playlists) · [Lyrics](#lyrics-in-your-script-or-tanglish) · [Keyboard shortcuts](#keyboard-shortcuts) · [Help](#troubleshooting)
 
