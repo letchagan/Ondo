@@ -266,6 +266,8 @@ h1{
 .btn-secondary{background:var(--bg-card);color:var(--fg);border:1.5px solid var(--line-strong)}
 .btn-secondary:hover{border-color:var(--coral);transform:translateY(-1px)}
 .btn:active{transform:translateY(0)}
+.btn-soon{background:transparent;color:var(--subtle);border:1.5px dashed var(--line-strong);cursor:default;box-shadow:none}
+.btn-soon:hover{transform:none}
 a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 
 .msg{
@@ -853,7 +855,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 }
 .roadmap-steps{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(4,1fr);
   gap:20px;
 }
 .step-card{
@@ -1026,6 +1028,9 @@ footer{
 footer > span a{color:var(--muted)}
 .footer-disclaimer{flex-basis:100%;font-size:12px;color:var(--subtle)}
 
+@media (max-width:1100px){
+  .roadmap-steps{grid-template-columns:repeat(2,1fr)}
+}
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;padding-top:18px;gap:36px}
   .mark-stage{max-width:270px;order:-1;justify-self:start}

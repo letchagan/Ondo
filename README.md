@@ -4,11 +4,11 @@
 
 # Ondo
 
-**A fast, native desktop music player for Windows and Linux.**
+**A fast, free music player for Windows, Linux and Android. iOS coming soon.**
 
 Search and stream music, build playlists, bring your playlists over from other apps, and sing along with synced lyrics, in your own script or in Tanglish.
 
-### [⬇ Download the latest version](https://github.com/letchagan/Ondo-Launch-page/releases/tag/0.1.0)
+### [⬇ Download the latest version](https://github.com/letchagan/Ondo/releases/latest)
 
 [Features](#features) · [Install](#install) · [Importing playlists](#importing-playlists) · [Lyrics](#lyrics-in-your-script-or-tanglish) · [Keyboard shortcuts](#keyboard-shortcuts) · [Help](#troubleshooting)
 
@@ -41,7 +41,7 @@ Search and stream music, build playlists, bring your playlists over from other a
 
 ## Install
 
-Go to the [**Releases**](https://github.com/letchagan/Ondo-Desktop/releases/latest) page and download the file for your system from **Assets**.
+Go to the [**Releases**](https://github.com/letchagan/Ondo/releases/latest) page and download the file for your system from **Assets**.
 
 ### Windows 10 / 11
 
@@ -62,6 +62,16 @@ Go to the [**Releases**](https://github.com/letchagan/Ondo-Desktop/releases/late
    ```
 
 Ondo needs ALSA (sound) and D-Bus, which almost every desktop Linux already includes. It runs on Ubuntu 22.04 / Debian 12 or newer and other distributions of a similar age.
+
+### Android
+
+1. On your phone, download the **`.apk`** file from **Assets** on the Releases page.
+2. Open it. If Android asks, allow **Install unknown apps** for your browser or file manager.
+3. Tap **Install**, then open **Ondo**.
+
+### iOS
+
+Coming soon.
 
 ### First launch
 

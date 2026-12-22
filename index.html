@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ondo — a free, fast desktop music player for Windows &amp; Linux</title>
-<meta name="description" content="Ondo is a free desktop music player written in Rust. Search and stream music, import playlists from Spotify, YouTube and Apple Music, and read synced lyrics in your own script or Tanglish.">
-<meta property="og:title" content="Ondo — a free, fast desktop music player">
-<meta property="og:description" content="Search and stream music, import your playlists, and sing along with synced lyrics in your own script or Tanglish. Free for Windows and Linux.">
+<title>Ondo — a free, fast music player for Windows, Linux &amp; Android</title>
+<meta name="description" content="Ondo is a free music player for Windows, Linux and Android. Search and stream music, import playlists from Spotify, YouTube and Apple Music, and read synced lyrics in your own script or Tanglish.">
+<meta property="og:title" content="Ondo — a free, fast music player">
+<meta property="og:description" content="Search and stream music, import your playlists, and sing along with synced lyrics in your own script or Tanglish. Free for Windows, Linux and Android. iOS coming soon.">
 <meta property="og:image" content="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +36,7 @@
       <a href="#download">Download</a>
     </nav>
     <div class="header-right">
-      <a class="status live" href="https://github.com/letchagan/Ondo-Launch-page/releases"><span class="dot"></span>v0.1.0 is out</a>
+      <a class="status live" href="https://github.com/letchagan/Ondo/releases/latest"><span class="dot"></span>Now on Android</a>
       <button id="themeBtn" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
         <svg id="themeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="5"></circle>
@@ -49,21 +49,29 @@
   <main>
     <section class="hero">
       <div>
-        <div class="eyebrow reveal-hero">v0.1.0 · Now available for Windows &amp; Linux</div>
+        <div class="eyebrow reveal-hero">New · Now on Android · iOS coming soon</div>
         <h1 class="reveal-hero delay-1">Music that moves like a wave.</h1>
-        <p class="lede reveal-hero delay-2">Ondo is a free desktop music player built in Rust. Search and stream any song, bring your playlists over from other apps, and sing along with synced lyrics, in your own script or in Tanglish.</p>
+        <p class="lede reveal-hero delay-2">Ondo is a free music player for your computer and your phone. Search and stream any song, bring your playlists over from other apps, and sing along with synced lyrics, in your own script or in Tanglish.</p>
 
         <div class="dl-row reveal-hero delay-3" data-download>
-          <a class="btn btn-primary" data-os="windows" href="https://github.com/letchagan/Ondo-Launch-page/releases">
+          <a class="btn btn-primary" data-os="windows" href="https://github.com/letchagan/Ondo/releases/latest">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
             <span>Download for Windows</span>
           </a>
-          <a class="btn btn-secondary" data-os="linux" href="https://github.com/letchagan/Ondo-Launch-page/releases">
+          <a class="btn btn-secondary" data-os="linux" href="https://github.com/letchagan/Ondo/releases/latest">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
             <span>Download for Linux</span>
           </a>
+          <a class="btn btn-secondary" data-os="android" href="https://github.com/letchagan/Ondo/releases/latest">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.23A11.4 11.4 0 0 0 12 8.13c-1.77 0-3.45.39-4.92 1.02L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+            <span>Download for Android</span>
+          </a>
+          <span class="btn btn-soon" data-os="ios" aria-disabled="true" title="The iOS app is on its way">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.68-1.1 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+            <span>iOS · Coming soon</span>
+          </span>
         </div>
-        <p class="msg reveal-hero delay-3">Free · No account needed · Windows 10/11 and 64-bit Linux</p>
+        <p class="msg reveal-hero delay-3">Free · No account needed · Windows 10/11, 64-bit Linux and Android (APK)</p>
 
         <div class="hero-specs reveal-hero delay-4" aria-label="Highlights">
           <div class="spec-item">
@@ -270,7 +278,7 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
           <h3>Free &amp; private</h3>
-          <p>No subscription, no account and no tracking. Your library stays on your computer.</p>
+          <p>No subscription, no account and no tracking. Your library stays on your device.</p>
         </article>
       </div>
     </section>
@@ -349,15 +357,20 @@
           <h3>Rust audio core</h3>
           <p>Native playback, streaming, media keys and output-device switching.</p>
         </div>
-        <div class="step-card current">
-          <div class="step-badge">◉ 02 · Out now</div>
+        <div class="step-card done">
+          <div class="step-badge">● 02 · Done</div>
           <h3>v0.1.0 public release</h3>
           <p>Playlists, playlist import, synced lyrics with Tanglish, custom shortcuts, shuffle, repeat and autoplay.</p>
         </div>
+        <div class="step-card current">
+          <div class="step-badge">◉ 03 · Out now</div>
+          <h3>Android app</h3>
+          <p>Ondo on your phone. Download the APK from the releases page.</p>
+        </div>
         <div class="step-card">
-          <div class="step-badge">○ 03 · Next</div>
-          <h3>Shaped by you</h3>
-          <p>Tell us what to build next. Feature ideas and bug reports are welcome on <a href="https://github.com/letchagan/Ondo-Desktop/issues">GitHub</a>.</p>
+          <div class="step-badge">○ 04 · Next</div>
+          <h3>iOS &amp; what you ask for</h3>
+          <p>The iOS app is coming soon. Tell us what to build next. Feature ideas and bug reports are welcome on <a href="https://github.com/letchagan/Ondo-Desktop/issues">GitHub</a>.</p>
         </div>
       </div>
     </section>
@@ -396,25 +409,33 @@
     <!-- Download -->
     <section id="download" class="cta reveal" aria-label="Download Ondo">
       <h2>Ready to listen?</h2>
-      <p>Free for Windows 10/11 and 64-bit Linux. No account needed.</p>
+      <p>Free for Windows 10/11, 64-bit Linux and Android. iOS is coming soon. No account needed.</p>
       <div class="dl-row center" data-download>
-        <a class="btn btn-primary" data-os="windows" href="https://github.com/letchagan/Ondo-Launch-page/releases">
+        <a class="btn btn-primary" data-os="windows" href="https://github.com/letchagan/Ondo/releases/latest">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
           <span>Download for Windows</span>
         </a>
-        <a class="btn btn-secondary" data-os="linux" href="https://github.com/letchagan/Ondo-Launch-page/releases">
+        <a class="btn btn-secondary" data-os="linux" href="https://github.com/letchagan/Ondo/releases/latest">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
           <span>Download for Linux</span>
         </a>
+        <a class="btn btn-secondary" data-os="android" href="https://github.com/letchagan/Ondo/releases/latest">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.23A11.4 11.4 0 0 0 12 8.13c-1.77 0-3.45.39-4.92 1.02L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+          <span>Download for Android</span>
+        </a>
+        <span class="btn btn-soon" data-os="ios" aria-disabled="true" title="The iOS app is on its way">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.68-1.1 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+          <span>iOS · Coming soon</span>
+        </span>
       </div>
-      <p class="cta-note">Windows may show “Windows protected your PC” because Ondo isn’t code-signed yet. Click <strong>More info → Run anyway</strong>.</p>
+      <p class="cta-note">Windows may show “Windows protected your PC” because Ondo isn’t code-signed yet. Click <strong>More info → Run anyway</strong>. On Android, open the downloaded <strong>.apk</strong> and allow <strong>Install unknown apps</strong> when asked.</p>
     </section>
   </main>
 
   <footer>
     <span>© 2026 Ondo · Made with <a href="https://slint.dev">Slint</a></span>
     <div class="footer-links">
-      <a href="https://github.com/letchagan/Ondo-Launch-page/releases">Releases</a>
+      <a href="https://github.com/letchagan/Ondo/releases/latest">Releases</a>
       <a href="https://github.com/letchagan/Ondo-Desktop#readme">Guide</a>
       <a href="https://github.com/letchagan/Ondo-Desktop/issues">Report a bug</a>
     </div>
