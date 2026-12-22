@@ -477,15 +477,20 @@
 
   // Download buttons: put the visitor's OS first
   var ua = (navigator.userAgent || '').toLowerCase();
-  var isLinux = ua.indexOf('linux') !== -1 && ua.indexOf('android') === -1;
-  if(isLinux){
+  var isAndroid = ua.indexOf('android') !== -1;
+  var isIOS = /iphone|ipad|ipod/.test(ua) || (ua.indexOf('macintosh') !== -1 && navigator.maxTouchPoints > 1);
+  var isLinux = ua.indexOf('linux') !== -1 && !isAndroid;
+  var first = isAndroid ? 'android' : isIOS ? 'ios' : isLinux ? 'linux' : null;
+  if(first){
     document.querySelectorAll('[data-download]').forEach(function(row){
-      var win = row.querySelector('[data-os="windows"]');
-      var lin = row.querySelector('[data-os="linux"]');
-      if(!win || !lin) return;
-      win.classList.replace('btn-primary', 'btn-secondary');
-      lin.classList.replace('btn-secondary', 'btn-primary');
-      row.insertBefore(lin, win);
+      var pick = row.querySelector('[data-os="' + first + '"]');
+      if(!pick) return;
+      if(first !== 'ios'){
+        var prim = row.querySelector('.btn-primary');
+        if(prim && prim !== pick) prim.classList.replace('btn-primary', 'btn-secondary');
+        pick.classList.replace('btn-secondary', 'btn-primary');
+      }
+      row.insertBefore(pick, row.firstElementChild);
     });
   }
 
